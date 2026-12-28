@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.gif" alt="Álefe Lucas — Cibersegurança, Redes e Linux" width="100%">
+<img src="./banner.png" alt="Álefe Lucas — Cibersegurança, Redes e Linux" width="100%">
 
 # Olá, eu sou o Álefe Lucas 👋
 
